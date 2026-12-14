@@ -1,4 +1,4 @@
-ConceptId,Label en,Label es,prefLabel en,prefLabel es,label,Type,Value,Doc,Source
+ConceptId,Label_en,Label_es,prefLabel_en,prefLabel_es,label,type,value,doc,source
 http://snomed.info/id/258343008,ABD (body structure),abdomen (estructura corporal),ABD,abdomen,Abdomen,term,"Parte del cuerpo que se encuentra entre el tórax y la pelvis e incluye el estómago (con la parte inferior del esófago), el intestino delgado y grueso, el hígado, la vesícula biliar, el bazo, el páncreas y la vejiga.",ASP18,textos
 http://snomed.info/id/33312009,Linear accelerator (qualifier value),acelerador lineal (calificador),Linear accelerator,acelerador lineal,acelerador lineal,term,Es un aparato complejo que se encarga de generar un haz de radiación del tamaño y la energía calculados para cada tratamiento.,ASP01,corpus
 http://snomed.info/id/33312009,Linear accelerator (qualifier value),acelerador lineal (calificador),Linear accelerator,acelerador lineal,acelerador lineal,term,Está situado en un “bunker” blindado para evitar que la radiación afecte al personal sanitario durante el tiempo del tratamiento.,ASP01,corpus
